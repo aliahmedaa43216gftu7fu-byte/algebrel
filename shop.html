@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>محل الجبريل | المتجر</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { background-color: #f4f7f6; color: #333; }
+        header { background: #1a365d; color: #fff; padding: 20px 0; text-align: center; }
+        nav { background: #2b6cb0; display: flex; justify-content: center; padding: 10px; }
+        nav a { color: white; text-decoration: none; margin: 0 15px; font-weight: bold; }
+        nav a:hover { color: #feebc8; }
+        .container { max-width: 1200px; margin: 40px auto; padding: 0 20px; }
+        h2 { text-align: center; margin-bottom: 30px; color: #1a365d; }
+        .products-grid { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; }
+        .product-card { background: white; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); width: 30%; min-width: 280px; overflow: hidden; text-align: center; padding: 15px; }
+        .product-card img { width: 100%; height: 200px; object-fit: cover; border-radius: 6px; }
+        .product-card h3 { margin: 15px 0 10px 0; color: #2b6cb0; }
+        .price { color: #e53e3e; font-weight: bold; font-size: 1.2rem; margin-bottom: 15px; }
+        .btn-buy { background: #2b6cb0; color: white; padding: 10px 20px; border: none; border-radius: 5px; cursor: pointer; font-size: 1.0rem; text-decoration: none; display: inline-block;}
+        .btn-buy:hover { background: #2c5282; }
+        footer { background: #1a365d; color: white; text-align: center; padding: 15px 0; margin-top: 40px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>محل الجبريل</h1>
+        <p>قسم البيع - تصفح أحدث الأجهزة</p>
+    </header>
+
+    <nav>
+        <a href="index.html">الرئيسية</a>
+        <a href="shop.html">المتجر (البيع)</a>
+        <a href="maintenance.html">خدمات الصيانة</a>
+        <a href="about.html">من نحن</a>
+        <a href="contact.html">اتصل بنا</a>
+    </nav>
+
+    <div class="container">
+        <h2>الأجهزة المتاحة للبيع</h2>
+        <div class="products-grid">
+            <!-- منتج 1 -->
+            <div class="product-card">
+                <img src="lg.jpeg" alt="شاشه lg">
+                <h3>شاشه عرض  LG بوصه 43</h3>
+                <p>ألوان رائعة ودقة متناهية مع ضمان لمدة سنتين.</p>
+                <p class="price">10000 ج.م</p>
+                <br>
+                <a href="https://wa.me/201060474993?text=أريد%20شراء%20شاشة%20عرض%2055%20بوصة" class="btn-buy" target="_blank">طلب عبر الواتساب</a>
+
+
+            </div>
+            <!-- منتج 2 -->
+            <div class="product-card">
+                <img src="images.jpg" alt="تلفزيون بانسونك">
+                <h3>تلفزيون بانسونك بمقاس 21 بوصة</h3>
+                <p>صوت نقي وصورة واضحة، مناسب لجميع الغرف.</p>
+                <p class="price">1000ج.م</p>
+                
+                <a href="https://wa.me/201060474993?text=أريد%20شراء%20تلفزيون بانسونك%20عرض%2021%20بوصة" class="btn-buy" target="_blank">طلب عبر الواتساب</a>
+
+            </div>
+            <!-- منتج 3 -->
+            <div class="product-card">
+                <img src="images (2).jpg" alt="مكواة بخار">
+                <h3>مكواة بخار</h3>
+                <p>قوة كَيّ خارقة وحماية كاملة للملابس الحساسة.</p>
+                <p class="price">600ج.م</p>
+                <br>              
+                <a href="https://wa.me/201060474993?text=أريد%20شراء%20مكواه بخار" class="btn-buy" target="_blank">طلب عبر الواتساب</a>
+        </div>
+    </div>
+
+    <footer>
+        <p>جميع الحقوق محفوظة © محل الجبريل 2026</p>
+    </footer>
+
+</body>
+</html>

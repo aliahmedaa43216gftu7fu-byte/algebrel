@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>محل الجبريل | الصيانة</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { background-color: #f4f7f6; color: #333; }
+        header { background: #1a365d; color: #fff; padding: 20px 0; text-align: center; }
+        nav { background: #2b6cb0; display: flex; justify-content: center; padding: 10px; }
+        nav a { color: white; text-decoration: none; margin: 0 15px; font-weight: bold; }
+        nav a:hover { color: #feebc8; }
+        .container { max-width: 800px; margin: 40px auto; padding: 0 20px; }
+        h2, h3 { color: #1a365d; margin-bottom: 20px; text-align: center; }
+        .services-list { background: white; padding: 25px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); margin-bottom: 30px; }
+        .services-list li { margin-bottom: 10px; list-style-type: square; list-style-position: inside; font-size: 1.1rem; }
+        
+        .whatsapp-section { background: white; padding: 30px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); text-align: center; }
+        .whatsapp-section p { margin-bottom: 20px; font-size: 1.1rem; color: #4a5568; }
+        
+        .btn-whatsapp { 
+            display: block; 
+            background: #25D366; /* لون الواتساب الشهير */
+            color: white; 
+            padding: 15px 20px; 
+            border-radius: 8px; 
+            text-decoration: none; 
+            font-size: 1.2rem; 
+            font-weight: bold; 
+            margin-bottom: 15px; 
+            transition: background 0.3s;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .btn-whatsapp:hover { background: #128C7E; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>محل الجبريل</h1>
+        <p>قسم الصيانة - تواصل معنا مباشرة عبر الواتساب</p>
+    </header>
+
+    <nav>
+        <a href="index.html">الرئيسية</a>
+        <a href="shop.html">المتجر (البيع)</a>
+        <a href="maintenance.html">خدمات الصيانة</a>
+        <a href="about.html">من نحن</a>
+        <a href="contact.html">اتصل بنا</a>
+    </nav>
+
+    <div class="container">
+        <!-- قائمة الخدمات -->
+        <div class="services-list">
+            <h2>خدماتنا في الصيانة</h2>
+            <ul>
+                <li>تصليح كافة أعطال الشاشات (تغيير ليدات، تصليح كروت الباور، الشاشات المكسورة).</li>
+                <li>صيانة التلفزيونات القديمة والحديثة بمختلف أنواعها.</li>
+                <li>إصلاح وصيانة المكاوي العادية ومكاوي البخار بقطع غيار أصلية.</li>
+                <li>فحص مجاني للجهاز عند إتمام الصيانة لدينا.</li>
+            </ul>
+        </div>
+
+        <!-- أزرار التواصل عبر الواتساب المباشر -->
+        <div class="whatsapp-section">
+            <h3>اضغط على نوع جهازك لطلب الصيانة فوراً</h3>
+            <p>اختر نوع الجهاز وسيقوم الموقع بفتح محادثة واتساب معنا مجهزة بالطلب:</p>
+            
+            <!-- زر صيانة شاشة/تلفزيون -->
+            <a href="https://wa.me/201060474993?text=أهلاً%20محل%20الجبريل،%20أريد%20حجز%20موعد%20صيانة%20لـ%20(تلفزيون%20/%20شاشة%20عرض)" class="btn-whatsapp" target="_blank">
+                🛠️ طلب صيانة (شاشة عرض / تلفزيون)
+            </a>
+
+            <!-- زر صيانة مكواة بخار -->
+            <a href="https://wa.me/201060474993?text=أهلاً%20محل%20الجبريل،%20أريد%20حجز%20موعد%20صيانة%20لـ%20(مكواة%20بخار)" class="btn-whatsapp" target="_blank">
+                💨 طلب صيانة (مكواة بخار)
+            </a>
+
+            <!-- زر صيانة مكواة عادية -->
+            <a href="https://wa.me/201060474993?text=أهلاً%20محل%20الجبريل،%20أريد%20حجز%20موعد%20صيانة%20لـ%20(مكواة%20عادية)" class="btn-whatsapp" target="_blank">
+                🔌 طلب صيانة (مكواة عادية)
+            </a>
+        </div>
+    </div>
+
+</body>
+</html>
